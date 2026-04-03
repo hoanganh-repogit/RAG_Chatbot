@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Black">
+    <option name="sdkName" value="Python 3.14" />
+  </component>
+  <component name="ProjectRootManager" version="2" project-jdk-name="Remote 3.10 Docker (sha256:35977d47eadfed7f820ec2211f2ff9eb3ae5c278c9c254ef5d6669c7b3c5ba9e)" project-jdk-type="Python SDK" />
+</project>
